@@ -1,0 +1,6 @@
+:HL["/mebel-demo/_next/static/chunks/3svv93asdsuay.css","style"]
+:HC["/",""]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"parta-odnomestnaya","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"catalog","h":262240,"c":"$Q2"}]]
+0:{"b":"PtxgvOj9TOCBVLqP8M6t1","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
