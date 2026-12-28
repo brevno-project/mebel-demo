@@ -1,4 +1,4 @@
 :HL["/mebel-demo/_next/static/chunks/0o4plogg7dau2.css","style"]
 :HC["/",""]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"ipUTMdlxYmC4FeX3qlW2p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Vd3lcS1CKcBIKpMfhCVeH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
