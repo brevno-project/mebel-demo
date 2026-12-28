@@ -1,6 +1,6 @@
-:HL["/mebel-demo/_next/static/chunks/32leg0ltnyyrz.css","style"]
+:HL["/mebel-demo/_next/static/chunks/2i569og558b7z.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"parta-odnomestnaya","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"catalog","h":262240,"c":"$Q2"}]]
-0:{"b":"ltzEUHL8b6bjEFbUBCeDc","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"E-GPvkbup81Z3vqR1afop","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
