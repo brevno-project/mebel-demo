@@ -1,5 +1,5 @@
-:HL["/mebel-demo/_next/static/chunks/2i569og558b7z.css","style"]
+:HL["/mebel-demo/_next/static/chunks/1ddbhaqe75exi.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"konstruktor","h":96,"c":"$Q2"}]]
-0:{"b":"E-GPvkbup81Z3vqR1afop","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"VyB3BM3b_WExGgGWnTHOl","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
